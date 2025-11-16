@@ -65,6 +65,8 @@ services/data_analyzer_old.py
 
 
 node_modules/
-.env
 *.log
+dist/
+build/
+.env
 __pycache__/
